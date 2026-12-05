@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bacteria browser · Boyle Heights Microbes</title>
+  <meta name="description" content="Browse the bacterial community of every water sample from the Boyle Heights fire with interactive Krona charts and micrographs.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='2' fill='%23ff6c0c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-browser">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Boyle Heights Microbes: home"><span class="brand__name">Boyle Heights Microbes</span> <span class="brand__sub">· Caltech</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Report</a>
+        <a href="browser.html" aria-current="page">Bacteria<span class="nav__more">&nbsp;browser</span></a>
+        <a href="map.html">Map</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="browser">
+    <aside class="sample-nav" aria-label="Samples">
+      <div class="sample-nav__head">
+        <h1>Bacteria browser</h1>
+        <p>Pick a sample to see which bacteria were in it. Use ↑ ↓ to step through.</p>
+        <div class="filters" role="group" aria-label="Filter by site" id="filters"></div>
+      </div>
+      <ul class="sample-list" id="sample-list"></ul>
+    </aside>
+
+    <section class="sample-view" id="sample-view" aria-live="polite">
+      <div class="sample-view__inner"><p class="muted">Loading samples…</p></div>
+    </section>
+  </main>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/browser.js"></script>
+</body>
+</html>

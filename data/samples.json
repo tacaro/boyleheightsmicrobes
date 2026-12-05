@@ -1,0 +1,457 @@
+{
+ "generated": "2026-12-04",
+ "fire_start": "2026-06-17",
+ "fire_end": "2026-06-24",
+ "sites": {
+  "upstream": {
+   "label": "Upstream",
+   "lat": 34.004236,
+   "lon": -118.197976,
+   "color": "#00a1b6",
+   "description": "LA River, about 150 m northwest (upstream) of the spout."
+  },
+  "spout": {
+   "label": "Spout",
+   "lat": 34.003523,
+   "lon": -118.196173,
+   "color": "#e7b800",
+   "description": "Where storm drain DDI 0026 empties into the LA River."
+  },
+  "downstream": {
+   "label": "Downstream",
+   "lat": 34.002733,
+   "lon": -118.195395,
+   "color": "#fb4e06",
+   "description": "LA River, about 100 m southeast (downstream) of the spout."
+  },
+  "warehouse": {
+   "label": "Warehouse",
+   "lat": 34.01537647285969,
+   "lon": -118.19378881514224,
+   "color": "#9b1d42",
+   "description": "Lineage Logistics cold-storage warehouse, Boyle Heights."
+  }
+ },
+ "drain_path": [
+  [
+   34.015376,
+   -118.192417
+  ],
+  [
+   34.014998,
+   -118.192417
+  ],
+  [
+   34.014625,
+   -118.192381
+  ],
+  [
+   34.014247,
+   -118.192381
+  ],
+  [
+   34.013869,
+   -118.192381
+  ],
+  [
+   34.013483,
+   -118.192368
+  ],
+  [
+   34.012949,
+   -118.192426
+  ],
+  [
+   34.012642,
+   -118.192525
+  ],
+  [
+   34.012282,
+   -118.192594
+  ],
+  [
+   34.011918,
+   -118.192649
+  ],
+  [
+   34.011554,
+   -118.192704
+  ],
+  [
+   34.011197,
+   -118.192787
+  ],
+  [
+   34.010833,
+   -118.192862
+  ],
+  [
+   34.010489,
+   -118.192965
+  ],
+  [
+   34.010127,
+   -118.193101
+  ],
+  [
+   34.009787,
+   -118.193273
+  ],
+  [
+   34.009458,
+   -118.193463
+  ],
+  [
+   34.009126,
+   -118.193637
+  ],
+  [
+   34.008794,
+   -118.193806
+  ],
+  [
+   34.008463,
+   -118.193951
+  ],
+  [
+   34.00813,
+   -118.194096
+  ],
+  [
+   34.00778,
+   -118.194239
+  ],
+  [
+   34.007431,
+   -118.194389
+  ],
+  [
+   34.007087,
+   -118.194542
+  ],
+  [
+   34.006745,
+   -118.194704
+  ],
+  [
+   34.006396,
+   -118.194843
+  ],
+  [
+   34.006045,
+   -118.194986
+  ],
+  [
+   34.005695,
+   -118.195142
+  ],
+  [
+   34.005343,
+   -118.195293
+  ],
+  [
+   34.004994,
+   -118.195468
+  ],
+  [
+   34.004719,
+   -118.195667
+  ],
+  [
+   34.004432,
+   -118.195868
+  ],
+  [
+   34.00406,
+   -118.196015
+  ],
+  [
+   34.003523,
+   -118.196173
+  ]
+ ],
+ "samples": [
+  {
+   "id": "L1",
+   "num": 1,
+   "date": "2026-06-19",
+   "day": 2,
+   "site": "downstream",
+   "note": "100 m downstream of spout",
+   "cells_per_ml": 74264804,
+   "cells_per_ml_se": 7661967,
+   "krona": "krona/L1.krona.html",
+   "image": {
+    "src": "assets/microscopy/L1.jpg",
+    "source_file": "6-19-100m_0001_fitc.jpg",
+    "index": 1,
+    "of": 11,
+    "note": null
+   }
+  },
+  {
+   "id": "L2",
+   "num": 2,
+   "date": "2026-06-21",
+   "day": 4,
+   "site": "warehouse",
+   "note": "SW corner of Lineage Warehouse",
+   "cells_per_ml": 26814277,
+   "cells_per_ml_se": 3026022,
+   "krona": "krona/L2.krona.html",
+   "image": {
+    "src": "assets/microscopy/L2.jpg",
+    "source_file": "6-21-sw_0002_fitc.jpg",
+    "index": 2,
+    "of": 8,
+    "note": null
+   }
+  },
+  {
+   "id": "L3",
+   "num": 3,
+   "date": "2026-06-21",
+   "day": 4,
+   "site": "downstream",
+   "note": "100 m downstream of spout",
+   "cells_per_ml": 9222427,
+   "cells_per_ml_se": 2104206,
+   "krona": "krona/L3.krona.html",
+   "image": {
+    "src": "assets/microscopy/L3.jpg",
+    "source_file": "6-21-100m_0011_fitc.jpg",
+    "index": 11,
+    "of": 11,
+    "note": null
+   }
+  },
+  {
+   "id": "L4",
+   "num": 4,
+   "date": "2026-06-21",
+   "day": 4,
+   "site": "upstream",
+   "note": "150 m upstream of spout",
+   "cells_per_ml": 4679739,
+   "cells_per_ml_se": 1540398,
+   "krona": null,
+   "image": {
+    "src": "assets/microscopy/L4.jpg",
+    "source_file": "6-21-150m-upstream_0004_fitc.jpg",
+    "index": 4,
+    "of": 12,
+    "note": null
+   }
+  },
+  {
+   "id": "L5",
+   "num": 5,
+   "date": "2026-06-21",
+   "day": 4,
+   "site": "spout",
+   "note": "At spout",
+   "cells_per_ml": 23641391,
+   "cells_per_ml_se": 6375379,
+   "krona": "krona/L5.krona.html",
+   "image": {
+    "src": "assets/microscopy/L5.jpg",
+    "source_file": "6-21-spout_0008_fitc.jpg",
+    "index": 8,
+    "of": 11,
+    "note": null
+   }
+  },
+  {
+   "id": "L6",
+   "num": 6,
+   "date": "2026-06-23",
+   "day": 6,
+   "site": "spout",
+   "note": "At spout",
+   "cells_per_ml": 300199981,
+   "cells_per_ml_se": 79517469,
+   "krona": "krona/L6.krona.html",
+   "image": {
+    "src": "assets/microscopy/L6.jpg",
+    "source_file": "6-23-spout_0011_fitc.jpg",
+    "index": 11,
+    "of": 11,
+    "note": null
+   }
+  },
+  {
+   "id": "L7",
+   "num": 7,
+   "date": "2026-06-23",
+   "day": 6,
+   "site": "downstream",
+   "note": "100 m downstream of spout",
+   "cells_per_ml": 229875409,
+   "cells_per_ml_se": 40497219,
+   "krona": "krona/L7.krona.html",
+   "image": {
+    "src": "assets/microscopy/L7.jpg",
+    "source_file": "6-23-100m_0011_fitc.jpg",
+    "index": 11,
+    "of": 11,
+    "note": null
+   }
+  },
+  {
+   "id": "L9",
+   "num": 9,
+   "date": "2026-06-27",
+   "day": 10,
+   "site": "warehouse",
+   "note": "Effluent mixed with pig feet and smoked salmon, sampled from N side of warehouse",
+   "cells_per_ml": 219131139,
+   "cells_per_ml_se": 36423783,
+   "krona": "krona/L9.krona.html",
+   "image": {
+    "src": "assets/microscopy/L9.jpg",
+    "source_file": "6-27-north-pigfeet_0003_fitc.jpg",
+    "index": 3,
+    "of": 10,
+    "note": null
+   }
+  },
+  {
+   "id": "L10",
+   "num": 10,
+   "date": "2026-07-05",
+   "day": 18,
+   "site": "downstream",
+   "note": "100 m downstream of spout",
+   "cells_per_ml": 137565485,
+   "cells_per_ml_se": 4082135,
+   "krona": null,
+   "image": {
+    "src": "assets/microscopy/L10.jpg",
+    "source_file": "7-5-100m-10xdil_0008_fitc.jpg",
+    "index": 8,
+    "of": 10,
+    "note": "Sample was diluted 10\u00d7 before imaging."
+   }
+  },
+  {
+   "id": "L11",
+   "num": 11,
+   "date": "2026-07-05",
+   "day": 18,
+   "site": "spout",
+   "note": "Sampled from spout",
+   "cells_per_ml": 120856618,
+   "cells_per_ml_se": 46643938,
+   "krona": "krona/L11.krona.html",
+   "image": {
+    "src": "assets/microscopy/L11.jpg",
+    "source_file": "7-5-spout_0005_fitc.jpg",
+    "index": 5,
+    "of": 10,
+    "note": null
+   }
+  },
+  {
+   "id": "L12",
+   "num": 12,
+   "date": "2026-06-21",
+   "day": 4,
+   "site": "warehouse",
+   "note": "Additional warehouse sample (south end of the warehouse).",
+   "cells_per_ml": 132446039,
+   "cells_per_ml_se": 21132937,
+   "krona": "krona/L12.krona.html",
+   "image": {
+    "src": "assets/microscopy/L12.jpg",
+    "source_file": "6-21-southend_0007_fitc.jpg",
+    "index": 7,
+    "of": 10,
+    "note": null
+   }
+  },
+  {
+   "id": "L13",
+   "num": 13,
+   "date": "2026-07-02",
+   "day": 15,
+   "site": "spout",
+   "note": "Additional sample from the spout.",
+   "cells_per_ml": 344730311,
+   "cells_per_ml_se": 78135199,
+   "krona": "krona/L13.krona.html",
+   "image": {
+    "src": "assets/microscopy/L13.jpg",
+    "source_file": "7-2-spout_0009_fitc.jpg",
+    "index": 8,
+    "of": 10,
+    "note": null
+   }
+  },
+  {
+   "id": "L14",
+   "num": 14,
+   "date": "2026-09-07",
+   "day": 82,
+   "site": "upstream",
+   "note": "Post rain 9/7, upstream 150 m, 70mL filtered",
+   "cells_per_ml": 17619689,
+   "cells_per_ml_se": 2099306,
+   "krona": "krona/L14.krona.html",
+   "image": {
+    "src": "assets/microscopy/L14.jpg",
+    "source_file": "9-8-100m-upstream_starthere_0002_fitc.jpg",
+    "index": 2,
+    "of": 10,
+    "note": null
+   }
+  },
+  {
+   "id": "L15",
+   "num": 15,
+   "date": "2026-09-07",
+   "day": 82,
+   "site": "downstream",
+   "note": "Post rain 9/7, downstream 100m, 75mL filtered",
+   "cells_per_ml": 7946134,
+   "cells_per_ml_se": 800125,
+   "krona": "krona/L15.krona.html",
+   "image": {
+    "src": "assets/microscopy/L15.jpg",
+    "source_file": "9-8-100m-downstream_starthere_0001_fitc.jpg",
+    "index": 1,
+    "of": 10,
+    "note": null
+   }
+  },
+  {
+   "id": "L16",
+   "num": 16,
+   "date": "2026-09-07",
+   "day": 82,
+   "site": "spout",
+   "note": "Post-rain sample from the spout (trial filtration), 60 mL filtered.",
+   "cells_per_ml": null,
+   "cells_per_ml_se": null,
+   "krona": "krona/L16.krona.html",
+   "image": null
+  },
+  {
+   "id": "L17",
+   "num": 17,
+   "date": "2026-09-07",
+   "day": 82,
+   "site": "spout",
+   "note": "Post rain 9/7, spout, 60mL filtered",
+   "cells_per_ml": 11563724,
+   "cells_per_ml_se": 1535971,
+   "krona": "krona/L17.krona.html",
+   "image": {
+    "src": "assets/microscopy/L17.jpg",
+    "source_file": "9-8-spout_starthere_0008_fitc.jpg",
+    "index": 8,
+    "of": 11,
+    "note": null
+   }
+  }
+ ]
+}

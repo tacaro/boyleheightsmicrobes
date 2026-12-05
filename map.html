@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map · Boyle Heights Microbes</title>
+  <meta name="description" content="Interactive map of the Boyle Heights fire sample sites: the Lineage Logistics warehouse, the storm drain spout, and the LA River upstream and downstream.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='2' fill='%23ff6c0c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-map">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Boyle Heights Microbes: home"><span class="brand__name">Boyle Heights Microbes</span> <span class="brand__sub">· Caltech</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Report</a>
+        <a href="browser.html">Bacteria<span class="nav__more">&nbsp;browser</span></a>
+        <a href="map.html" aria-current="page">Map</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mapview">
+    <div id="map" role="region" aria-label="Map of sample sites"></div>
+    <aside class="panel" id="panel" aria-live="polite">
+      <div class="panel__inner"><p class="muted">Loading…</p></div>
+    </aside>
+  </main>
+
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/map.js"></script>
+</body>
+</html>
