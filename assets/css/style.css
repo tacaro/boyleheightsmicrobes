@@ -335,6 +335,8 @@ dialog.lightbox .lightbox__close {
   border: 1px solid var(--line); border-radius: var(--radius);
   background: #fff;
 }
+.report-image { cursor: zoom-in; }
+.report-image:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
 .panel-label {
   position: absolute; z-index: 1;
   max-width: 42%; padding: 5px 8px;

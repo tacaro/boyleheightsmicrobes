@@ -4,6 +4,49 @@
 
   const article = document.getElementById("report");
   const toc = document.getElementById("toc");
+  const imageViewer = document.getElementById("image-viewer");
+  const viewerImage = imageViewer.querySelector("img");
+  const viewerCaption = imageViewer.querySelector("p");
+
+  // Prefer project figures when they correspond to a markdown figure; all other
+  // references keep their embedded markdown image as a fallback.
+  const localFigures = {
+    image2: "assets/figures/LLAR_E_coli_by_year.png",
+    image4: "assets/figures/microscopy.jpg"
+  };
+
+  function preferLocalFigures(markdown) {
+    Object.entries(localFigures).forEach(([reference, source]) => {
+      const definition = new RegExp("^\\[" + reference + "\\]:.*$", "m");
+      markdown = markdown.replace(definition, "[" + reference + "]: " + source);
+    });
+    return markdown;
+  }
+
+  function enableImageViewer() {
+    document.querySelectorAll(".report img, .hero__figure img").forEach((image) => {
+      image.classList.add("report-image");
+      image.tabIndex = 0;
+      image.setAttribute("role", "button");
+      image.setAttribute("aria-label", "Open image larger");
+
+      const open = () => {
+        viewerImage.src = image.currentSrc || image.src;
+        viewerImage.alt = image.alt || "Enlarged report image";
+        const caption = image.closest("figure")?.querySelector("figcaption")?.textContent || image.alt;
+        viewerCaption.textContent = caption || "";
+        imageViewer.showModal();
+      };
+
+      image.addEventListener("click", open);
+      image.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          open();
+        }
+      });
+    });
+  }
 
   function slugify(text) {
     return text.toLowerCase()
@@ -19,7 +62,7 @@
       return r.text();
     })
     .then((md) => {
-      article.innerHTML = marked.parse(md);
+      article.innerHTML = marked.parse(preferLocalFigures(md));
 
       // The H1 is shown in the hero.
       const h1 = article.querySelector("h1");
@@ -32,6 +75,8 @@
         a.target = "_blank";
         a.rel = "noopener";
       });
+
+      enableImageViewer();
 
       // Table of contents from H2s.
       const used = new Set();
