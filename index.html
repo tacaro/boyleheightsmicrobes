@@ -1,72 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Boyle Heights Fire: Microbiology Report</title>
-  <meta name="description"
-    content="Caltech microbiologists and citizen scientists measured bacteria in the LA River and around the Lineage Logistics warehouse after the June 2026 Boyle Heights fire. Read the report and explore the data.">
-  <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='2' fill='%23ff6c0c'/%3E%3C/svg%3E">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boyle Heights Microbes · Overview</title>
+  <meta name="description" content="An overview of the microbiology investigation following the 2026 Boyle Heights warehouse fire.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='2' fill='%23ff6c0c'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
-<body class="page-home">
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="brand" href="index.html" aria-label="Boyle Heights Microbes: home"><span class="brand__name">Boyle
-          Heights Microbes</span> <span class="brand__sub">· Caltech</span></a>
-      <nav class="nav" aria-label="Main">
-        <a href="index.html" aria-current="page">Report</a>
-        <a href="browser.html">Bacteria<span class="nav__more">&nbsp;browser</span></a>
-        <a href="map.html">Map</a>
-      </nav>
-    </div>
-  </header>
-
+<body class="page-home page-overview">
+  <header class="site-header"><div class="site-header__inner">
+    <a class="brand" href="index.html" aria-label="Boyle Heights Microbes: home"><span class="brand__name">Boyle Heights Microbes</span> <span class="brand__sub">· Caltech</span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Overview</a><a href="report.html">Report</a><a href="browser.html">Bacteria<span class="nav__more">&nbsp;browser</span></a><a href="map.html"> Sample Map</a></nav>
+  </div></header>
   <main>
-    <section class="hero">
-      <div>
-        <h1 id="report-title">Boyle Heights Fire: Microbiology Report</h1>
-        <p class="hero__lede">After the June 2026 fire at the Lineage Logistics cold-storage warehouse, Caltech
-          microbiologists and citizen scientists measured the bacteria in firefighting runoff and in the LA River.</p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="map.html">Explore the map</a>
-          <a class="btn" href="browser.html">Browse the bacteria</a>
-        </div>
+    <section class="overview-hero">
+      <div class="overview-hero__copy"><p class="eyebrow">Caltech · Karthikeyan Lab · Dec 2026</p>
+        <h1>Boyle Heights Fire: LA River Microbiology</h1>
+        <p class="overview-hero__lede">On June 17, 2026, a fire broke out at the Lineage Logistics cold-storage warehouse in Boyle Heights and burned for 8 days. Much of the water used to fight it carried rotting food through storm drains into the LA River. We analyzed water samples taken during and after the fire to look for the amount and types of bacteria present.</p>
+        <div class="hero__actions"><a class="btn btn--primary" href="report.html">Read the report <span aria-hidden="true">→</span></a><a class="btn" href="map.html">Explore sampling sites</a></div>
       </div>
-      <figure class="hero__figure">
-        <img src="assets/microscopy/L6.jpg"
-          alt="Fluorescence micrograph: water from the spout densely packed with green, DNA-stained bacterial cells."
-          width="1200" height="1004">
-        <figcaption>Bacteria in water from the spout, June 23, 2026, stained green with a DNA dye. <a
-            href="browser.html#L6">See what they are →</a></figcaption>
-      </figure>
+      <figure class="overview-hero__figure"><img src="assets/figures/microscopy.jpg" alt="Paneled fluorescence microscopy figure showing bacteria upstream, near the warehouse, at the spout, and downstream from the fire runoff." width="1200" height="900"><span class="panel-label panel-label--a">Bacteria upstream of the spout</span><span class="panel-label panel-label--d">Bacteria downstream of the spout</span><figcaption>DNA-stained bacteria from samples collected around the fire site. <a href="browser.html#L6">Open the sample browser →</a></figcaption></figure>
     </section>
-
-
-    <div class="report-layout">
-      <nav class="toc" aria-label="Report sections">
-        <h2>Contents</h2>
-        <ol id="toc"></ol>
-      </nav>
-      <article class="report" id="report">
-        <p class="muted">Loading report…</p>
-      </article>
-    </div>
+    <section class="overview-findings" aria-labelledby="findings-title"><div class="overview-section-head"><p class="eyebrow">Report Overview</p><h2 id="findings-title">Firefighting Runoff from the June 2026 Boyle Heights Warehouse Fire Contaminated the LA River</h2><p>On June 17, 2026, a fire broke out at the Lineage Logistics cold-storage warehouse in Boyle Heights and burned for 8 days. Much of the water used to fight it carried rotting food through storm drains into the LA River. Residents of the area reported rancid smells, dirty water and sludge. On June 22, LA Public Works was alerted to a fish kill in the LA River Estuary and Dominguez Gap Wetlands, most likely caused by bacteria originating at the warehouse using up the oxygen in the water.
+With local citizen scientists, we sampled the warehouse, the drain outlet into the river, and the river above and below it, with a follow-up after the first significant rains in September. We counted bacteria under a microscope and sequenced all the DNA in each sample to identify species. Sequencing detects DNA rather than living cells, so "not detected" means below our detection limits, and we cannot confirm that every organism was alive or infectious. We emphasize that, with there being so many bacteria, more harmful organisms may have been present at low abundances - just “swamped out” by everything else.</p></div>
+      <div class="finding-grid"><article class="finding-card finding-card--accent"><strong>30x Typical Bacteria</strong><span>300+ million cells per mL at the spout and downstream</span><p>More than 30× of bacteria the concentration measured in uncontaminated LA River water. Cell concentrations match those typically seen in wastewater or sewage.</p></article><article class="finding-card"><strong>4 sites</strong><span>sampled from warehouse to river</span><p>Warehouse, spout, upstream, and downstream locations let us follow the path of runoff.</p></article><article class="finding-card"><strong>Methods</strong><span>We analyzed cells microscopy + DNA profiles</span><p>We combined direct microscopy counts with metagenomic sequencing to identify communities.</p></article></div>
+    </section>
+    <article class="brief-report" id="brief-report"><p class="muted">Loading report overview…</p></article>
+    <section class="overview-note" aria-label="Study note"><div class="overview-note__mark">!</div><div><p class="eyebrow">How to read these results</p><p>Sequencing detects DNA rather than living cells, so “not detected” means below our detection limits. We cannot confirm that every organism was alive or infectious. The results are a snapshot of this event, not a complete risk assessment.</p></div><a class="text-link" href="report.html#boyle-heights-lineage-fire-microbiology-full-report">Methods &amp; limitations <span aria-hidden="true">→</span></a></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <span>Boyle Heights Fire microbiology · California Institute of Technology</span>
-      <span>With <a href="https://eycej.org/">East Yard Communities for Environmental Justice</a> and <a
-          href="https://healthebay.org/">Heal the Bay</a></span>
-    </div>
-  </footer>
-
-  <script src="assets/vendor/marked.js"></script>
-  <script src="assets/js/report.js"></script>
+  <footer class="site-footer"><div class="site-footer__inner"><span>Boyle Heights Fire microbiology · California Institute of Technology</span><span>With <a href="https://eycej.org/">East Yard Communities for Environmental Justice</a> and <a href="https://healthebay.org/">Heal the Bay</a></span></div></footer>
+  <script src="assets/vendor/marked.js"></script><script src="assets/js/overview.js"></script>
 </body>
-
 </html>
