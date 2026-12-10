@@ -1,10 +1,11 @@
 # Boyle Heights Microbes
 
-A static website for the Caltech microbiology report on the June 2026 Lineage Logistics warehouse fire in Boyle Heights. It has three pages:
+A static website for the Caltech microbiology report on the June 2026 Lineage Logistics warehouse fire in Boyle Heights. It has four pages:
 
-- **Report** (`index.html`): the text of `report.md` and its key figures.
+- **Overview** (`index.html`): a hand-written landing page with the key findings.
+- **Report** (`report.html`): the full text of `report.md`, with a table of contents.
 - **Bacteria browser** (`browser.html`): a Krona chart, micrograph and measurements for every sample.
-- **Map** (`map.html`): an OpenStreetMap view of the four sample sites. Clicking a site shows its Krona chart and micrograph, with a date menu when the site was sampled more than once.
+- **Sample Map** (`map.html`): an OpenStreetMap view of the four sample sites. Clicking a site shows its Krona chart and micrograph, with a date menu when the site was sampled more than once.
 
 Plain HTML, CSS and JavaScript with no build step. Leaflet and marked are copied into `assets/vendor/`.
 
@@ -21,8 +22,11 @@ python3 -m http.server
 
 | To change… | Edit |
 |---|---|
-| Report text, headings, figure captions | `report.md` (Markdown; figures are inline `<figure>` blocks) |
-| Report figures | `assets/figures/` |
+| Overview page text | `index.html` |
+| Report text and figures | `report.md` (Markdown, as exported from Google Docs; images are embedded) |
+| Overview hero photo | `assets/img/la-river.jpg` |
+| Figures used outside the report | `assets/figures/` |
+| Styles | `assets/css/style.css` (then run `scripts/stamp_assets.py`, below) |
 | Sample metadata | `samples.xlsx`, then rebuild the data (below) |
 | Krona charts | `krona/L#.krona.html` (a sample with no file shows as "Not sequenced") |
 | Site coordinates, descriptions, colors, storm-drain line | `SITES` / `DRAIN_PATH` in `scripts/build_data.py`, then rebuild |
@@ -42,9 +46,19 @@ python3 scripts/build_data.py --skip-images         # only rewrite samples.json
 
 The script picks each sample's representative micrograph from the in-focus half of its image set: the image whose cell count is closest to the set's median. All micrographs get the same brightness stretch, so samples can be compared by eye.
 
+## Before you push: stamp the CSS/JS versions
+
+GitHub Pages tells browsers to cache files for 10 minutes, so after a push a visitor can get the new page with the old stylesheet. Every CSS/JS link therefore carries a hash of its file (`style.css?v=3c8d9d8c`). After changing any file in `assets/css/` or `assets/js/`, run:
+
+```sh
+python3 scripts/stamp_assets.py
+```
+
+`report.md` and `data/samples.json` don't need this. The pages ask the browser to re-check them on every load.
+
 ## Deploy (GitHub Pages)
 
-Settings → Pages → Build and deployment → **Deploy from a branch** → `main` / `(root)`. The empty `.nojekyll` file tells Pages to serve the files as they are.
+Live at <https://tacaro.github.io/boyleheightsmicrobes/>, published from `main` / `(root)` (Settings → Pages). Each push redeploys within a minute or two. The empty `.nojekyll` file tells Pages to serve the files as they are.
 
 Everything in the repository is published, including spreadsheets. Keep files you don't want public out of the repo, or list them in `.gitignore`.
 

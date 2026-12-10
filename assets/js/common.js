@@ -11,7 +11,7 @@
 
   function loadData() {
     if (!dataPromise) {
-      dataPromise = fetch("data/samples.json")
+      dataPromise = fetch("data/samples.json", { cache: "no-cache" }) // revalidate after rebuilds
         .then((r) => {
           if (!r.ok) throw new Error("HTTP " + r.status);
           return r.json();

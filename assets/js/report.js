@@ -1,4 +1,4 @@
-/* Home page: render report.md and build the table of contents. */
+/* Report page: render report.md and build the table of contents. */
 (function () {
   "use strict";
 
@@ -13,7 +13,7 @@
       .slice(0, 60);
   }
 
-  fetch("report.md")
+  fetch("report.md", { cache: "no-cache" }) // revalidate so edits show up right after a push
     .then((r) => {
       if (!r.ok) throw new Error("HTTP " + r.status);
       return r.text();
