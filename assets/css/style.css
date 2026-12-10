@@ -240,7 +240,7 @@ dialog.lightbox .lightbox__close {
 .overview-hero__lede { width: 100%; max-width: none; margin: 0 0 30px; color: var(--ink-2); font-size: 20px; line-height: 1.5; }
 .overview-hero__figure { position: relative; margin: 0; }
 .overview-hero__figure img { display: block; width: 100%; aspect-ratio: 1.18; object-fit: cover; border-radius: var(--radius); background: #071718; }
-.overview-hero__figure figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.45; color: var(--ink-3); }
+.overview-hero__figure figcaption { margin-top: 12px; padding: 10px 14px; border-radius: var(--radius); background: rgba(255, 255, 255, 0.84); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12); backdrop-filter: blur(2px); font-size: 13.5px; line-height: 1.45; color: var(--ink-2); }
 .overview-brief { max-width: 1200px; margin: 0 auto; padding: 0 24px 84px; display: grid; grid-template-columns: 1fr; gap: 16px; }
 .overview-brief__section { min-height: 184px; padding: 26px 24px 28px; border-top: 3px solid var(--ink); background: var(--surface-2); display: grid; grid-template-columns: minmax(210px, .34fr) minmax(0, 1fr); column-gap: 40px; }
 .overview-brief__section h2 { font-size: clamp(25px, 3vw, 34px); letter-spacing: -.025em; }
